@@ -1,4 +1,20 @@
 User-agent: *
 Allow: /
 
+# 네이버 검색 로봇
+User-agent: Yeti
+Allow: /
+
+# AI 검색·요약 에이전트
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://jipsanam.github.io/sitemap.xml
